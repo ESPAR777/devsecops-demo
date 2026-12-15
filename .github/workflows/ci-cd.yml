@@ -5,8 +5,13 @@ on:
     branches: [ main ]
     paths-ignore:
       - 'kubernetes/deployment.yaml'  # Ignore changes to this file to prevent loops
+      - 'terraform/**'
+      - '.github/workflows/infra-ci-cd.yml'
   pull_request:
     branches: [ main ]
+    paths-ignore:
+      - 'terraform/**'
+      - '.github/workflows/infra-ci-cd.yml'
 
 jobs:
   test:
