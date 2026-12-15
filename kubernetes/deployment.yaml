@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: tic-tac-toe
-        image: ghcr.io/espar777/devsecops-demo:sha-c0dd93a0b44459fa229cea20fe0958f40bd4cd36
+        image: ghcr.io/espar777/devsecops-demo:sha-62d65858cecada9396c305e935d29f124c4c8aae
         # Image will be automatically updated by CI/CD pipeline
         imagePullPolicy: Always
         ports:
