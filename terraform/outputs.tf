@@ -37,3 +37,8 @@ output "kubeconfig_command" {
   description = "Command to configure kubectl for this EKS cluster"
   value       = "aws eks update-kubeconfig --region ${var.aws_region} --name ${aws_eks_cluster.main.name}"
 }
+
+output "bastion_instance_id" {
+  description = "Instance ID of the private SSM bastion host"
+  value       = aws_instance.bastion.id
+}
